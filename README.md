@@ -100,7 +100,7 @@ the project includes Maven Wrapper.
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/puredrop-dairy.git
+git clone https://github.com/Ali-Noor1/puredrop-dairy.git
 cd puredrop-dairy
 ```
 
@@ -192,36 +192,12 @@ curl.exe -i http://localhost:8080/api/reports/route-summary
 
 ### Actual API Response
 
-{
-"value":  [
-{
-"routeName":  "Route A",
-"totalLitres":  4487.61,
-"deliveryCount":  2000
-},
-{
-"routeName":  "Route B",
-"totalLitres":  4502.77,
-"deliveryCount":  2000
-},
-{
-"routeName":  "Route C",
-"totalLitres":  4496.16,
-"deliveryCount":  2000
-},
-{
-"routeName":  "Route D",
-"totalLitres":  4493.66,
-"deliveryCount":  2000
-},
-{
-"routeName":  "Route E",
-"totalLitres":  4507.42,
-"deliveryCount":  2000
-}
-],
-"Count":  5
-}
+HTTP/1.1 200
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 11 Dec 2026 07:03:57 GMT
+
+[{"routeName":"Route A","totalLitres":4487.61,"deliveryCount":2000},{"routeName":"Route B","totalLitres":4502.77,"deliveryCount":2000},{"routeName":"Route C","totalLitres":4496.16,"deliveryCount":2000},{"routeName":"Route D","totalLitres":4493.66,"deliveryCount":2000},{"routeName":"Route E","totalLitres":4507.42,"deliveryCount":2000}]
 
 ## H2 Database Console
 
